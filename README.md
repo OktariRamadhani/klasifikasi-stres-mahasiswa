@@ -12,7 +12,8 @@ Mengklasifikasikan tingkat stres mahasiswa berdasarkan:
 - Frekuensi aktivitas ekstrakurikuler per minggu
 
 ## Dataset
-- Nama: **Student Stress Factors** (isi sumber dan link dataset di sini, misalnya Kaggle)
+- Nama: **Student Stress Factors**
+- Sumber: diberikan oleh dosen pengampu mata kuliah Data Mining, Universitas Sriwijaya
 - Ukuran awal: 520 baris, 6 kolom (5 fitur + 1 target)
 - Setelah menghapus duplikat: **104 baris unik**
 - Target: tingkat stres (1-5), 5 kelas dengan distribusi relatif seimbang
